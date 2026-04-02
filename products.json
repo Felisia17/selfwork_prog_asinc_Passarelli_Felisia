@@ -1,0 +1,19 @@
+[
+    {
+        "name": "PlayStation 5",
+        "categoria": "Elettronica",
+        "prezzo": 50
+    }, 
+
+    {
+        "name": "Laptop",
+        "categoria":"Elettronica",
+        "prezzo": 600
+    },
+    {
+        "name": "Giacca",
+        "categoria":"Abbigliamento",
+        "prezzo": 150
+    }
+
+]
